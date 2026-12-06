@@ -1,0 +1,1 @@
+{"description":"Firmador de pases Google Wallet para Lux Rides (sin dependencias)","engines":{"node":"20"},"main":"server.js","name":"lux-rides-wallet-signer","scripts":{"start":"node server.js"},"version":"1.0.0"}
